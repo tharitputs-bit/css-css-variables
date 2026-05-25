@@ -4,4 +4,19 @@
   margin: 0;
 }
 
-/* Start coding here */
+:root {
+  --background-color: cornsilk;
+  --padding-size-5: 20px;
+  --branding-color: #ff7f50;
+  --font-triple-extra-large: 100px;
+}
+
+.introduction {
+  background-color: var(--background-color);
+  padding: var(--padding-size-5);
+}
+
+.introduction h1 {
+  color: var(--branding-color);
+  font-size: var(--font-triple-extra-large);
+}
